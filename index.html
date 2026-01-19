@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🚨 Alert: Help Us!</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; text-align: center; background: #f4f4f4; padding: 30px; }
+        .card { background: white; padding: 25px; border-radius: 15px; box-shadow: 0 10px 20px rgba(0,0,0,0.1); max-width: 400px; margin: auto; }
+        .shayari { font-style: italic; color: #555; margin-bottom: 15px; font-size: 14px; line-height: 1.5; }
+        .btn-report { background: #ed4956; color: white; padding: 18px; text-decoration: none; border-radius: 8px; display: block; font-weight: bold; margin: 15px 0; font-size: 18px; }
+        .share-section { display: none; margin-top: 20px; border-top: 1px solid #eee; padding-top: 15px; }
+        .btn-wa { background: #25D366; color: white; padding: 12px; text-decoration: none; border-radius: 8px; display: block; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <div class="shayari">
+        "Kar bhala toh ho bhala, yeh baat yaad rakhna,<br>
+        In dhokebaazon ka chehra hamesha yaad rakhna.<br>
+        Ek report teri kisi ki zindagi bacha legi,<br>
+        Insaaniyat ka farz tum bas nibha dena."
+    </div>
+
+    <p style="font-size: 14px;">Niche click karke <b>'Scam or Fraud'</b> chunein aur <b>Submit</b> karein.</p>
+    
+    <a href="https://www.instagram.com/khanarman__7/report/" class="btn-report" onclick="triggerShare()">DABAO AUR REPORT KARO</a>
+
+    <div id="shareBox" class="share-section">
+        <p><b>Shabash!</b> Ab ise 3 doston ko bhejein taaki account jaldi ban ho:</p>
+        <a href="https://api.whatsapp.com/send?text=Bhai is scammer ki report kar jaldi, sirf 5 second lagenge. Maine kar di ab teri baari: [APKI_GITHUB_LINK]" class="btn-wa">3 Doston ko Share Karein</a>
+    </div>
+</div>
+
+<script>
+    function triggerShare() {
+        // User jaise hi click karega, 2 second baad share option aa jayega
+        setTimeout(function(){
+            document.getElementById('shareBox').style.display = 'block';
+        }, 2000);
+    }
+</script>
+
+</body>
+</html>
